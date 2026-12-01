@@ -5,7 +5,7 @@ IN: aoc-2026.01
 : get-ids ( -- id-#s )
   "vocab:aoc-2026/01/input.txt"
   utf8 file-lines
-  [ string>number ] map-sift ;
+  [ dec> ] map-sift ;
 
 MEMO: sorted-ids ( -- least-common-to-most )
   get-ids sorted-histogram keys ;
