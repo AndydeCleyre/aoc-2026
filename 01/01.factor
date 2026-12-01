@@ -15,3 +15,8 @@ MEMO: sorted-ids ( -- least-common-to-most )
 
 : part2 ( -- product-of-3-least-common )
   sorted-ids 3 head product ;
+
+! Without function definitions:
+
+! "vocab:aoc-2026/01/input.txt" utf8 file-lines [ dec> ] map-sift
+! sorted-histogram keys &[ 3 tail* product | 3 head product ]
